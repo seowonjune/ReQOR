@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use ReQOR in your research, please cite the paper on arXiv."
+title: "ReQOR"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: Seo
+    given-names: Wonjune
+  - family-names: Park
+    given-names: Minkyung
+  - family-names: Park
+    given-names: Saerom
+preferred-citation:
+  type: article
+  title: "ReQOR: Operator-Discrepancy Subspace Repair for Quantization-Conditioned Backdoors in Large Language Models"
+  authors:
+    - family-names: Seo
+      given-names: Wonjune
+    - family-names: Park
+      given-names: Minkyung
+    - family-names: Park
+      given-names: Saerom
+  journal: "arXiv preprint arXiv:2611.32755"
+  year: 2026
+  url: "https://arxiv.org/abs/2611.32755"
